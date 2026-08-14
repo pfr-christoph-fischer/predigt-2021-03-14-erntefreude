@@ -9,7 +9,7 @@ series: Passionszeit 2020
 summary: "Mitten in den Leidenserinnerungen der Passionszeit: Ein Hoffnungsschimmer. Das Leiden ist nicht umsonst. Im Gegenteil: Daraus wächst etwas und fängt an zu blühen -- echtes Leben. Der Sonntag Lätare wird zu einem \"kleinen Osterfest\", wenn uns im Gleichnis vom Weizenkorn schon die Vorfreude auf Ostern und Auferstehung entgegenleuchtet."
 source: pfarrplaner
 source_id: "29@www.pfarrplaner.de"
-cover: cover.jpg
+cover: erntefreude.jpg
 cover_alt: "Titelbild zur Predigt \"Erntefreude\"."
 legacy_id: 29
 events:
